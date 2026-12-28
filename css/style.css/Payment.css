@@ -1,0 +1,317 @@
+.payment-main { padding: 24px; overflow: auto; }
+.payment-filters { display:flex; gap:12px; align-items:end; margin-bottom:18px; flex-wrap:wrap; }
+.payment-filters label { display:grid; gap:6px; font-weight:700; }
+.payment-filters select { min-width:220px; padding:8px; }
+.payment-filters button, .payment-button { border:0; border-radius:8px; padding:10px 14px; background:#168486; color:#fff; font-weight:700; text-decoration:none; cursor:pointer; }
+.payment-card { margin-bottom:14px; padding:16px; border:1px solid #ccd5d5; border-radius:12px; background:#fff; }
+.payment-card-heading { display:flex; justify-content:space-between; gap:12px; }
+.payment-details { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.payment-details div { padding:8px; background:#f3f7f6; }
+.payment-details dt { font-size:12px; color:#667; } .payment-details dd { margin:4px 0 0; font-weight:700; }
+.payment-status { padding:5px 9px; border-radius:12px; }
+.status-unpaid { background:#e4e4e4; } .status-pending { background:#ffe08a; }
+.status-for-verification { background:#b9d9ff; } .status-paid { background:#bce7c8; }
+.status-rejected { background:#ffd0d0; }
+.payment-rejection { padding:10px; border-left:4px solid #c83b3b; background:#fff1f1; }
+.payment-dialog { width:min(520px,calc(100% - 30px)); border:0; border-radius:12px; }
+.payment-dialog form { display:grid; gap:12px; }.payment-dialog button { padding:10px; }
+.gcash-placeholder { min-height:180px; display:grid; place-items:center; border:2px dashed #9aa; text-align:center; }
+.gcash-qr { max-width:260px; max-height:260px; margin:auto; object-fit:contain; }
+.empty-payment { text-align:center; color:#667; }
+.pay-now-button{display:inline-block;padding:8px 10px;border-radius:7px;background:#168486;color:#fff;font-weight:700;text-decoration:none}.gcash-checkout{max-width:520px}.checkout-summary{padding:12px;border-radius:10px;background:#eef7f6}.gcash-brand{display:flex;align-items:center;gap:10px;color:#0877bd}.gcash-brand strong{font-size:18px}
+@media(max-width:700px){ .payment-details{grid-template-columns:1fr 1fr}.payment-filters select{min-width:160px} }
+
+
+
+
+
+/* =========================================
+   CUSTOMER PAYMENT CHECKOUT BUTTONS
+   ========================================= */
+
+/* Arrange payment method buttons */
+#methodChoices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* Common styling */
+#methodChoices button,
+#closePaymentDialog {
+    min-height: 48px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* OVER THE COUNTER - CASH */
+#methodChoices button[type="submit"][value="select_cash"] {
+    flex: 1 1 220px;
+    background: #168486;
+    color: #ffffff;
+}
+
+#methodChoices button[type="submit"][value="select_cash"]:hover {
+    background: #106e70;
+    box-shadow: 0 4px 10px rgba(22, 132, 134, 0.2);
+    transform: translateY(-2px);
+}
+
+/* GCASH BUTTON */
+#chooseGcash {
+    flex: 1 1 220px;
+    background: #0877d1;
+    color: #ffffff;
+}
+
+#chooseGcash:hover {
+    background: #0562ad;
+    box-shadow: 0 4px 10px rgba(8, 119, 209, 0.2);
+    transform: translateY(-2px);
+}
+
+/* CLOSE BUTTON */
+#closePaymentDialog {
+    margin-top: 10px;
+    min-width: 100px;
+    background: #e5e7eb;
+    color: #333333;
+}
+
+#closePaymentDialog:hover {
+    background: #d1d5db;
+}
+
+/* Keyboard focus */
+#methodChoices button:focus-visible,
+#closePaymentDialog:focus-visible {
+    outline: 3px solid #D3B92C;
+    outline-offset: 3px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    #methodChoices {
+        flex-direction: column;
+    }
+
+    #methodChoices button {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    #closePaymentDialog {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Make the top-right Dashboard button wide enough for its text */
+.topbar .top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar .top-actions .top-icon {
+  width: auto;
+  min-width: 42px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Mobile menu button (hidden on wide screens, shown on small screens) */
+.mobile-nav-toggle {
+  display: none;
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  color: #f4b41a;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-nav-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #168486;
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .mobile-nav-toggle {
+    display: inline-flex;
+  }
+
+  .workspace {
+    position: relative;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    width: 270px;
+    max-width: 85vw;
+    transform: translateX(-100%);
+    transition: transform 0.22s ease;
+    overflow-y: auto;
+  }
+
+  body.sidebar-open .sidebar {
+    transform: translateX(0);
+  }
+
+  body.sidebar-open .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.45);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.topbar .top-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.topbar .top-actions .top-icon {
+  position: relative;
+  width: 10px;   /* <-- Lapad (width) ng bilog */
+  height: 40px;  /* <-- Taas (height) ng bilog */
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.topbar .top-actions .top-home,
+.topbar .top-actions .top-info {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.topbar .top-actions .top-menu {
+  background: rgba(110, 126, 92, 0.72);
+  color: #f4be1d;
+}
+
+.topbar .top-actions .top-badge {
+  position: absolute;
+  top: -9px;
+  right: -6px;
+  min-width: 20px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #e3262e;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  
+}
+
+/* Optional drawer toggle for #sidebar when clicking the middle menu button */
+.sidebar-backdrop {
+  display: none;
+}
+
+.sidebar.is-drawer-open {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  width: 270px;
+  max-width: 85vw;
+  overflow-y: auto;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+body.drawer-open .sidebar-backdrop {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.45);
+}

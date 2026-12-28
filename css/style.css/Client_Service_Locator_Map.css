@@ -1,0 +1,312 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7f4;
+  color: #24352b;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #e4eae4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  background: #e6f2e8;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.brand h1 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.brand p {
+  color: #718075;
+  font-size: 13px;
+}
+
+.location-badge {
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #e6f2e8;
+  color: #287344;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.page-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 35px auto;
+}
+
+.intro {
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  color: #378451;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.intro h2 {
+  font-size: clamp(25px, 4vw, 36px);
+  margin: 10px 0;
+  line-height: 1.2;
+}
+
+.intro p {
+  max-width: 650px;
+  color: #6b796f;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.map-card {
+  background: white;
+  border: 1px solid #e5ebe5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(30, 60, 35, 0.07);
+}
+
+.map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+}
+
+.map-heading h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.map-heading p {
+  font-size: 13px;
+  color: #78857b;
+}
+
+.reset-btn {
+  padding: 10px 14px;
+  border: 1px solid #d9e6db;
+  background: #f3f8f3;
+  color: #28683d;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.reset-btn:hover {
+  background: #e1efe3;
+}
+
+#map {
+  width: 100%;
+  height: 570px;
+  background: #e8eee8;
+  z-index: 1;
+}
+
+.map-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  border-top: 1px solid #edf0ed;
+  color: #748076;
+  font-size: 11px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 19px;
+  background: white;
+  border: 1px solid #e5ebe5;
+  border-radius: 12px;
+}
+
+.info-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #edf5ee;
+  font-size: 21px;
+}
+
+.info-card h4 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.info-card p {
+  color: #718075;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.notice {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #718075;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    padding: 15px 5%;
+  }
+
+  .brand h1 {
+    font-size: 16px;
+  }
+
+  .brand p {
+    font-size: 11px;
+  }
+
+  .location-badge {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+
+  .page-container {
+    width: 92%;
+    margin: 25px auto;
+  }
+
+  .map-heading {
+    align-items: flex-start;
+    padding: 17px;
+  }
+
+  .map-heading h3 {
+    font-size: 15px;
+  }
+
+  .reset-btn {
+    font-size: 11px;
+    padding: 9px;
+  }
+
+  #map {
+    height: 450px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .location-badge {
+    letter-spacing: 0;
+  }
+
+  #map {
+    height: 380px;
+  }
+}
+
+
+
+.map-container {
+  width: 100%;
+  height: 570px;
+  overflow: hidden;
+  border-radius: 0 0 12px 12px;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .map-container {
+    height: 450px;
+  }
+}
+
+
+
+/* Notification badge on the main menu icon */
+.menu-toggle {
+    position: relative;
+    overflow: visible;
+}
+
+.menu-notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #dc2626;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    border: 2px solid #ffffff;
+    border-radius: 50px;
+
+    line-height: 1;
+    z-index: 999;
+    pointer-events: none;
+}

@@ -1,0 +1,123 @@
+.admin-logout-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(96, 101, 101, .72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.admin-logout-modal[hidden] {
+  display: none !important;
+}
+
+.admin-logout-box {
+  position: relative;
+  width: min(650px, 100%);
+  padding: 55px 35px 40px;
+  border-radius: 35px;
+  color: #001c1d;
+  background: #e5c335;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+
+.admin-logout-close {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  color: #001415;
+  background: transparent;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.admin-logout-message {
+  margin: 12px 0 18px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.admin-logout-box h2 {
+  margin: 0 0 28px;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.admin-logout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.admin-logout-button {
+  display: inline-flex;
+  width: min(205px, 100%);
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admin-logout-cancel,
+.admin-logout-exit {
+  color: #020202;
+  background: #fff;
+}
+
+.admin-logout-confirm,
+.admin-logout-login {
+  color: #071a1a;
+  background: #126b6d;
+}
+
+.admin-logout-button:hover,
+.admin-logout-button:focus-visible {
+  transform: translateY(-1px);
+}
+
+.admin-logout-help {
+  margin: 22px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .admin-logout-box {
+    padding: 70px 20px 32px;
+    border-radius: 25px;
+  }
+
+  .admin-logout-box h2 {
+    font-size: 23px;
+  }
+
+  .admin-logout-actions {
+    gap: 10px;
+  }
+
+  .admin-logout-button {
+    min-height: 48px;
+  }
+}

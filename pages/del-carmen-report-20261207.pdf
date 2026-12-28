@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1444 >>
+stream
+BT
+/F1 9 Tf
+46 790 Td
+12 TL
+(Del Carmen Poblacion Auto Assist) Tj
+T*
+(Reports and Analytics) Tj
+T*
+(Generated: Dec 7, 2026 6:04 AM) Tj
+T*
+(Report type: Customers) Tj
+T*
+(Date range: This Year \(2026\)) Tj
+T*
+() Tj
+T*
+(SUMMARY) Tj
+T*
+(Total registered customers: 6) Tj
+T*
+(Monthly Jan 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Feb 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Mar 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Apr 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly May 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Jun 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Jul 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Aug 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Sep 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Oct 2026: new customers 0, customer activity 0) Tj
+T*
+(Monthly Nov 2026: new customers 4, customer activity 4) Tj
+T*
+(Monthly Dec 2026: new customers 2, customer activity 19) Tj
+T*
+() Tj
+T*
+(FILTERED REPORT RECORDS \(6\)) Tj
+T*
+(Customer ID | Name | Registered) Tj
+T*
+(26 | Isolation Test Customer | 2026-12-06 23:09) Tj
+T*
+(24 | Integration Test Customer Updated | 2026-12-06 23:06) Tj
+T*
+(18 | Matig-aldao | 2026-11-29 21:35) Tj
+T*
+(16 | Crisna A. Matig-aldao | 2026-11-21 23:50) Tj
+T*
+(14 | Jairen A. Matig-aldao | 2026-11-18 23:18) Tj
+T*
+(2 | Jairen A. Matig-aldao | 2026-11-13 00:10) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1807
+%%EOF

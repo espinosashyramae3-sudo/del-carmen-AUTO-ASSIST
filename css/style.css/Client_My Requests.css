@@ -1,0 +1,958 @@
+/* =========================================
+   COLORS
+   ========================================= */
+
+:root {
+
+    --teal: #1b777c;
+    --teal-light: #418e91;
+
+    --yellow: #e5c335;
+
+    --page-gray: #e8e9eb;
+    --table-gray: #dfe0e2;
+
+    --text: #15191b;
+    --muted: #636b70;
+
+    --white: #ffffff;
+
+}
+
+
+/* =========================================
+   RESET
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    margin: 0;
+
+    background: var(--white);
+
+    color: var(--text);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   APP
+   ========================================= */
+
+.app {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-rows:
+        auto
+        minmax(0, 1fr)
+        auto;
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.topbar {
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding:
+        0 1rem 0 3rem;
+
+    background: var(--teal);
+
+    color: var(--white);
+
+}
+
+
+.topbar-brand {
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+}
+
+
+.topbar-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 0.6rem;
+
+}
+
+
+.topbar-actions button {
+
+    width: 32px;
+
+    height: 32px;
+
+    border: 0;
+
+    border-radius: 50%;
+
+    background: var(--teal-light);
+
+    color: var(--white);
+
+    display: grid;
+
+    place-items: center;
+
+}
+
+
+.topbar-actions button:hover {
+
+    background: #5aa4a5;
+
+}
+
+
+.mobile-menu {
+
+    display: none !important;
+
+}
+
+
+/* =========================================
+   MAIN LAYOUT
+   ========================================= */
+
+.layout {
+
+    min-height: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(180px, 220px)
+        minmax(0, 1fr);
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+.sidebar {
+
+    min-height: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: var(--yellow);
+
+    overflow-y: auto;
+
+}
+
+
+.sidebar-title {
+
+    margin: 0;
+
+    padding:
+        0.7rem
+        0.5rem
+        1rem;
+
+    text-align: center;
+
+    font-size:
+        clamp(1rem, 1.4vw, 1.25rem);
+
+    line-height: 1.7;
+
+    font-weight: 700;
+
+}
+
+
+.side-nav {
+
+    display: grid;
+
+    gap: 0.65rem;
+
+    padding:
+        0 1.2rem 1rem;
+
+}
+
+
+.nav-button {
+
+    width: 100%;
+
+    min-height: 30px;
+
+    padding:
+        0.35rem 0.5rem;
+
+    border: 0;
+
+    border-radius: 5px;
+
+    background: #31888c;
+
+    color: #102024;
+
+    box-shadow:
+        0 2px 3px #0000001c;
+
+    text-align: center;
+
+}
+
+
+.nav-button:hover,
+.nav-button.active {
+
+    background: #25787e;
+
+    color: var(--white);
+
+}
+
+
+/* =========================================
+   PROFILE
+   ========================================= */
+
+.profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 0.6rem;
+
+    min-height: 60px;
+
+    margin-top: auto;
+
+    padding:
+        0.5rem 0.8rem;
+
+    border-top:
+        1px solid #f3d85d;
+
+}
+
+
+.avatar {
+
+    flex: 0 0 46px;
+
+    width: 46px;
+
+    height: 46px;
+
+    border-radius: 50%;
+
+    background: var(--page-gray);
+
+}
+
+
+.profile-name {
+
+    display: block;
+
+    font-size: 0.65rem;
+
+    font-weight: 700;
+
+}
+
+
+.profile-level {
+
+    display: block;
+
+    margin-top: 0.2rem;
+
+    font-size: 0.55rem;
+
+}
+
+
+/* =========================================
+   LOGOUT
+   ========================================= */
+
+.logout {
+
+    width: fit-content;
+
+    margin:
+        0.4rem
+        0
+        0.5rem
+        0.9rem;
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    color: var(--text);
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   MAIN
+   ========================================= */
+
+.main {
+
+    min-width: 0;
+
+    min-height: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: var(--page-gray);
+
+    overflow-y: auto;
+
+    overflow-x: hidden;
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        var(--yellow)
+        #d6d6d6;
+
+}
+
+
+/* Yellow scrollbar */
+
+.main::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+
+.main::-webkit-scrollbar-track {
+
+    background: #d6d6d6;
+
+}
+
+
+.main::-webkit-scrollbar-thumb {
+
+    background: var(--yellow);
+
+    border-radius: 10px;
+
+}
+
+
+.main::-webkit-scrollbar-thumb:hover {
+
+    background: #c9aa13;
+
+}
+
+
+/* =========================================
+   TOOLBAR
+   ========================================= */
+
+.main-toolbar {
+
+    min-height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding:
+        0.5rem
+        0.8rem
+        0.5rem
+        1.5rem;
+
+    background: #e3e4e6;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 5;
+
+}
+
+
+.page-title {
+
+    margin: 0;
+
+    font-size:
+        clamp(
+            0.9rem,
+            1.5vw,
+            1.1rem
+        );
+
+    font-weight: 400;
+
+}
+
+
+/* =========================================
+   SEARCH
+   ========================================= */
+
+.search {
+
+    display: flex;
+
+    align-items: center;
+
+    width:
+        min(250px, 45%);
+
+    height: 26px;
+
+    padding:
+        0 0.45rem;
+
+    border:
+        1px solid #b9babc;
+
+    border-radius: 5px;
+
+    background: #f7f7f8;
+
+}
+
+
+.search-icon {
+
+    font-size: 0.7rem;
+
+}
+
+
+.search input {
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding:
+        0 0.3rem;
+
+    border: 0;
+
+    outline: 0;
+
+    background: transparent;
+
+    font-size: 0.7rem;
+
+}
+
+
+.voice-button {
+
+    border: 0;
+
+    background: transparent;
+
+}
+
+
+/* =========================================
+   REPAIR REQUEST SECTION
+   ========================================= */
+
+.requests-section {
+
+    flex: 0 0 auto;
+
+    padding:
+        0.9rem 1rem 1.2rem;
+
+}
+
+
+.requests-title {
+
+    margin:
+        0 0 0.8rem;
+
+    font-size:
+        clamp(
+            1rem,
+            1.7vw,
+            1.2rem
+        );
+
+    font-weight: 400;
+
+}
+
+
+/* =========================================
+   TABLE CONTAINER
+   ========================================= */
+
+.requests-table-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    overflow-y: visible;
+
+    background: var(--table-gray);
+
+}
+
+
+/* =========================================
+   TABLE
+   ========================================= */
+
+.requests-table {
+
+    width: 100%;
+
+    min-width: 700px;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+
+    font-size: 0.62rem;
+
+}
+
+
+/* =========================================
+   TABLE HEADER
+   ========================================= */
+
+.requests-table thead {
+
+    background: var(--teal);
+
+    color: var(--white);
+
+}
+
+
+.requests-table th {
+
+    padding:
+        0.45rem 0.35rem;
+
+    text-align: left;
+
+    font-size: 0.58rem;
+
+    font-weight: 400;
+
+    white-space: nowrap;
+
+}
+
+
+/* Column widths */
+
+.requests-table th:nth-child(1) {
+    width: 14%;
+}
+
+.requests-table th:nth-child(2) {
+    width: 23%;
+}
+
+.requests-table th:nth-child(3) {
+    width: 16%;
+}
+
+.requests-table th:nth-child(4) {
+    width: 13%;
+}
+
+.requests-table th:nth-child(5) {
+    width: 10%;
+}
+
+.requests-table th:nth-child(6) {
+    width: 24%;
+}
+
+
+/* =========================================
+   TABLE BODY
+   ========================================= */
+
+.requests-table tbody tr {
+
+    background: var(--table-gray);
+
+    border-bottom:
+        1px solid #c7c8ca;
+
+}
+
+
+.requests-table tbody tr:hover {
+
+    background: #d6d7d9;
+
+}
+
+
+.requests-table td {
+
+    padding:
+        0.35rem;
+
+    vertical-align: middle;
+
+    line-height: 1.25;
+
+    word-wrap: break-word;
+
+}
+
+
+/* =========================================
+   STATUS
+   ========================================= */
+
+.status {
+
+    font-size: 0.6rem;
+
+}
+
+
+.status.pending {
+
+    color: #5b5200;
+
+}
+
+
+.status.progress {
+
+    color: #315c61;
+
+}
+
+
+.status.completed {
+
+    color: #315c3a;
+
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding:
+        0.7rem 3rem;
+
+    background: var(--teal-light);
+
+    color: #264b4e;
+
+    font-size: 0.65rem;
+
+}
+
+
+.footer p {
+
+    margin: 0;
+
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 800px) {
+
+    .topbar {
+
+        padding-left: 1.5rem;
+
+    }
+
+
+    .layout {
+
+        grid-template-columns:
+            minmax(160px, 190px)
+            minmax(0, 1fr);
+
+    }
+
+
+    .requests-section {
+
+        padding-left: 0.8rem;
+
+        padding-right: 0.8rem;
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 650px) {
+
+    .topbar {
+
+        min-height: 52px;
+
+        padding:
+            0 0.8rem;
+
+    }
+
+
+    .topbar-brand {
+
+        max-width: 200px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .topbar-actions button:not(.mobile-menu) {
+
+        display: none;
+
+    }
+
+
+    .mobile-menu {
+
+        display: grid !important;
+
+    }
+
+
+    .layout {
+
+        display: block;
+
+        overflow: visible;
+
+    }
+
+
+    .sidebar {
+
+        display: none;
+
+        min-height: auto;
+
+        max-height: 70vh;
+
+        overflow-y: auto;
+
+    }
+
+
+    .sidebar.open {
+
+        display: flex;
+
+    }
+
+
+    .main {
+
+        width: 100%;
+
+    }
+
+
+    .main-toolbar {
+
+        padding:
+            0.6rem
+            0.8rem;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .search {
+
+        width: 100%;
+
+        max-width: none;
+
+    }
+
+
+    .requests-section {
+
+        padding:
+            0.8rem
+            0.5rem
+            1rem;
+
+    }
+
+
+    /*
+       The table stays readable on a phone.
+       The user can swipe left and right.
+    */
+
+    .requests-table-container {
+
+        overflow-x: auto;
+
+        -webkit-overflow-scrolling: touch;
+
+    }
+
+
+    .requests-table {
+
+        min-width: 760px;
+
+    }
+
+
+    .footer {
+
+        min-height: 55px;
+
+        padding:
+            0.7rem 0.8rem;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        text-align: center;
+
+    }
+
+}
+
+
+
+
+
+
+/* I-lock ang viewport height para mawala ang outer scrollbar sa Client_My Requests */
+html,
+body,
+.vehicle-app,
+.workspace,
+.main-content {
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+/* Panatilihing walang vertical scrollbar ang mismong requests section at table wrapper */
+.requests-content,
+.requests-table-frame {
+  overflow-y: hidden !important;
+}
+
+
+

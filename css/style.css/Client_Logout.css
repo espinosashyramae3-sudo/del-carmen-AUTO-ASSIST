@@ -1,0 +1,294 @@
+.logout-dialog {
+  width: min(590px, calc(100vw - 32px));
+  max-width: none;
+  max-height: min(82vh, 500px);
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 25px;
+  color: #07191a;
+  background: #1b8584;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .26);
+}
+
+.logout-dialog::backdrop {
+  background: rgba(228, 230, 230, .76);
+  backdrop-filter: blur(1px);
+}
+
+.logout-dialog[open] {
+  animation: logout-dialog-in .18s ease-out;
+}
+
+@keyframes logout-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.logout-dialog-inner {
+  position: relative;
+  display: flex;
+  min-height: 320px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 36px 42px;
+  text-align: center;
+}
+
+.logout-dialog-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #050b0b;
+  background: transparent;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.logout-dialog-close:hover,
+.logout-dialog-close:focus-visible {
+  background: rgba(255, 255, 255, .18);
+}
+
+.logout-dialog-close[hidden] {
+  display: none;
+}
+
+.logout-dialog-message {
+  margin: 0;
+  font-size: clamp(14px, 2vw, 17px);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.logout-dialog-title {
+  margin: 11px 0 0;
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.logout-dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.logout-dialog-button {
+  display: inline-flex;
+  min-width: 145px;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logout-dialog-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.logout-dialog-button-cancel {
+  color: #07191a;
+  background: #dce7e6;
+}
+
+.logout-dialog-button-confirm,
+.logout-dialog-button-exit,
+.logout-dialog-button-login {
+  color: #15191b;
+  background: #e5c335;
+}
+
+.logout-dialog-button-exit {
+  color: #fff;
+  background: #14666a;
+}
+
+.logout-dialog-button:hover {
+  filter: brightness(1.04);
+}
+
+.logout-dialog-help {
+  margin: 17px 0 0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.logout-dialog-help strong,
+.logout-page-countdown strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.logout-dialog-help a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.logout-dialog[data-state="success"] .logout-dialog-inner {
+  min-height: 340px;
+}
+
+.logout-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 20px;
+  background: #e7e8ea;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+.logout-page-card {
+  display: flex;
+  width: min(590px, 100%);
+  min-height: 320px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 42px 30px;
+  border-radius: 25px;
+  color: #07191a;
+  background: #1b8584;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .2);
+  text-align: center;
+}
+
+.logout-page-card img {
+  width: 50px;
+  height: 56px;
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+
+.logout-page-card p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.logout-page-card h1 {
+  margin: 11px 0 26px;
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.2;
+}
+
+.logout-page-card a {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 30px;
+  border-radius: 6px;
+  color: #15191b;
+  background: #e5c335;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logout-page-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logout-page-actions .logout-page-exit {
+  color: #fff;
+  background: #14666a;
+}
+
+.logout-page-card a:hover,
+.logout-page-card a:focus-visible {
+  filter: brightness(1.04);
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.logout-page-countdown {
+  margin-top: 16px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+@media (max-width: 520px) {
+  .logout-dialog {
+    border-radius: 18px;
+  }
+
+  .logout-dialog-inner {
+    min-height: 285px;
+    padding: 54px 20px 30px;
+  }
+
+  .logout-dialog-actions {
+    width: 100%;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  .logout-dialog-button {
+    width: 50%;
+    min-width: 0;
+    padding-right: 8px;
+    padding-left: 8px;
+    font-size: 13px;
+  }
+
+  .logout-page-actions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .logout-page-actions a {
+    width: 50%;
+    padding-right: 8px;
+    padding-left: 8px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logout-dialog[open] {
+    animation: none;
+  }
+}
+
+
+
+
+
+/* Keep the dashboard workspace itself from scrolling. */
+.vehicle-app,
+.vehicle-app .workspace,
+.vehicle-app .main-content,
+.vehicle-app .content-scroll,
+.vehicle-app .requests-content {
+  overflow-y: hidden !important;
+}

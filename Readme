@@ -1,0 +1,73 @@
+# Del Carmen Poblacion Auto Assist System
+
+A PHP and MySQL service-request application for drivers, motorcycle riders, and tricycle drivers in Barangay Del Carmen Poblacion, Siargao.
+
+## Features
+
+- Customer-facing pages, admin pages, and the public entry page are served as PHP; start at `index.php`.
+- Customer sign-in and registration backed by the `users` table.
+- Service requests saved in `service_requests`, with selected catalog services saved in `request_services`.
+- Admin review, approval, and cancellation backed by `service_requests`, `request_status_history`, and `notifications`.
+- Admin and customer notifications, unread counts, dashboard summaries, and recent request activity are loaded from MySQL.
+- Admin request statuses (accepted, confirmed, processing, ongoing, completed, and canceled) are recorded in request history and notify the customer.
+- Customer dashboard cards show live request counts and open the matching request details.
+- Mobile Responsive: Designed to adjust clean and readable on mobile screens for drivers on the road.
+
+## Tech Stack Used
+
+- PHP
+- MySQL / MariaDB
+- HTML
+- CSS
+- JavaScript
+
+## Local setup
+
+1. Start Apache and MySQL/MariaDB in XAMPP.
+2. Use the existing `del_carmen_auto_assist` database, or import `php/del_carmen_auto_assist.sql` into phpMyAdmin for a new installation. Do not import the dump over an already populated database.
+3. For an existing database, run `php/service_request_status_migration.sql` once to add the `confirmed` request status. The `notifications` table is already part of the schema.
+4. If your local database credentials differ from the XAMPP defaults, update `php/database.php`.
+5. Open `index.php` and choose a role, or go directly to `pages/Client.php/Client_Sign-In.php`. Customers submit requests from Customer Home or the Service Locator Map; submitted requests and status updates appear in Notifications and the dashboard.
+6. Sign in with an account whose database role is `admin` to review and update requests in Admin Customer Requests. Every permitted status change is recorded and sent to the customer.
+
+Existing unhashed local passwords are upgraded to PHP password hashes when their owner next signs in. New registrations store hashed passwords.
+
+# testing 
+ after  you set app in local host open your browser visit your project paste `del_carmen_auto_assist` if your web is already running in localhost for proper lunch 
+
+if your web is already running in localhost you  may test your web
+
+# customer 
+1. Register as customer to your web.
+2. log in as customer to test your web if functioning well.
+3. After log in you may test your web to submit request to admin.
+
+# admin
+After you log in as customer next  you log in again as admin
+1. log in as admin 
+2. Open the dashboard in admin go to the customer request admin can edit the status of your request.
+3. Admin put in the system if the request of customer has been approved or cancel ex.(admin put into your request is approved customer see the request if it's approved ).
+4. log out as admin, log in again as customer you may see the status or your request is approved.
+
+# feedback/bugs report
+list the feedback to your of what they may change to your web
+
+# Fix/Rivision
+You may the bugs or problem in your web
+
+# Final Approval
+this part if the client is satisfied to yor web no more changes client may say (Goods/approved)
+
+# live Deployment 
+You may deploy live your web into real domain
+
+# maintenance 
+developer may observe or maintain the web if there's bus in your web
+
+After your testing you well see here during testing is working well/already working then you can give it to your actual customer/admin.
+ 
+
+ # MEMBER: JAIREN A. MATIG-ALDAO, SHYRAMAE S. ESPINOSA
+ 
+
+
