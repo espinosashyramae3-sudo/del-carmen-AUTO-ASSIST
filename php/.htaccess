@@ -1,0 +1,3 @@
+
+SetEnv GOOGLE_CLIENT_SECRET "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"
+SetEnv GOOGLE_REDIRECT_URI "http://localhost/Del%20Carmen%20Poblacion%20Auto%20Assist/php/google_auth.php"
