@@ -1,4 +1,4 @@
-Sir DRI KO RKN GE UPLOAD SIR SA DRIVE KY DKO MKA UPLOAD DRI SA GITHUB CGE NKO BLIK2 SIR (https://drive.google.com/file/d/1kE6bjZtP8afJwyTB5hYD-5xHrcngxm66/view?usp=sharing)
+Sir DRI KO RKN GE UPLOAD SIR SA DRIVE KY DKO MKA UPLOAD DRI SA GITHUB CGE NKO BLIK2 SIR (https://drive.google.com/drive/folders/1FGs4hxwimdlakiwMwmzHkmmJfsKB2YPO?usp=sharing)
 
 
 
